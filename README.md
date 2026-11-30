@@ -1,5 +1,5 @@
 P5.1 · Práctica: Organiza un viaje con Google
-Fase 1: El correo
+## Fase 1: El correo
 
 ### 1.1 Seis herramientas de Google																																																																					
 
