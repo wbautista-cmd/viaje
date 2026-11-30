@@ -33,7 +33,7 @@
 * *(Pega aquí tu captura completa de la configuración IMAP en Gmail)*
 
 ### 2.2 – 2.3 Prueba entre dos cuentas
-* *(Pega aquí tu captura completa de las dos sesiones enviando y respondiendo el correo)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/45153f40-c29c-44a0-9dbb-502b781ad395" />*
 
 ### 2.4 Análisis de cabeceras: SPF, DKIM y DMARC
 * **SPF (Sender Policy Framework):** Indica `PASS` y verifica que la IP del servidor remitente está autorizada por el dominio para enviar correos en su nombre.
