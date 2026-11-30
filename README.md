@@ -2,6 +2,15 @@ P5.1 · Práctica: Organiza un viaje con Google
 ## Fase 1: El correo
 
 ### 1.1 Seis herramientas de Google																																																																					
+| Herramienta | Propósito | Público objetivo (Target) |
+| :--- | :--- | :--- |
+| **Gmail** | Envío, recepción y organización de correo electrónico con etiquetas, filtros y antispam. | Usuarios particulares, estudiantes y empresas que necesitan comunicación profesional o personal. |
+| **Google Calendar** | Gestión de agendas, eventos, recordatorios, calendarios compartidos y planificación de tiempo. | Estudiantes, equipos de trabajo y cualquier usuario que quiera organizar citas y tareas. |
+| **Google Maps** | Navegación GPS, cálculo de rutas por transporte, búsqueda de lugares y mapas personalizados. | Viajeros, conductores, peatones y negocios locales. |
+| **Google Sheets** | Creación y edición de hojas de cálculo con fórmulas, gráficos y trabajo colaborativo en la nube. | Estudiantes, contables, analistas y equipos que gestionan presupuestos o datos. |
+| **Google Drive** | Almacenamiento en la nube, sincronización de archivos y gestión de permisos de compartición. | Usuarios particulares, centros educativos y empresas que trabajan con archivos compartidos. |
+| **Google Tasks** | Gestión sencilla de listas de tareas pendientes con fechas límite integrada con Gmail y Calendar. | Personas que buscan organizar pendientes diarios o entregas sin complejidad. |
+
 
 enlace:https://docs.google.com/document/d/1uKX2hFnek6YjhXOW1ee1LXAAXvvHZbVWpr-IOq51O-s/edit?usp=sharing											
 
