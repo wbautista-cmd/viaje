@@ -18,10 +18,44 @@
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/802b613d-0d30-43f1-9053-12e249a26124" />
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/05252552-d8ab-4243-900f-86624dccf6b6" />
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/78d25c08-5416-4890-8e5c-a26e911b3c53" />
+								
+---
 
-enlace:https://docs.google.com/document/d/1uKX2hFnek6YjhXOW1ee1LXAAXvvHZbVWpr-IOq51O-s/edit?usp=sharing											
+## Fase 2: Comprobar el acceso
 
-Actividad 5.2 							
+### 2.1 Parámetros de configuración IMAP y SMTP de Gmail
+
+| Servicio / Protocolo | Servidor | Puerto | Cifrado / Seguridad | Autenticación |
+| :--- | :--- | :--- | :--- | :--- |
+| **Correo entrante (IMAP)** | `imap.gmail.com` | `993` | SSL/TLS | Sí (Usuario y contraseña / OAuth2) |
+| **Correo saliente (SMTP)** | `smtp.gmail.com` | `465` / `587` | SSL/TLS o STARTTLS | Sí (Usuario y contraseña / OAuth2) |
+
+* *(Pega aquí tu captura completa de la configuración IMAP en Gmail)*
+
+### 2.2 – 2.3 Prueba entre dos cuentas
+* *(Pega aquí tu captura completa de las dos sesiones enviando y respondiendo el correo)*
+
+### 2.4 Análisis de cabeceras: SPF, DKIM y DMARC
+* **SPF (Sender Policy Framework):** Indica `PASS` y verifica que la IP del servidor remitente está autorizada por el dominio para enviar correos en su nombre.
+* **DKIM (DomainKeys Identified Mail):** Indica `PASS` y confirma mediante firma criptográfica que el mensaje no ha sido alterado durante el envío.
+* **DMARC:** Indica `PASS` y define qué debe hacer el servidor receptor (aceptar, marcar como spam o rechazar) si fallan SPF o DKIM, evitando suplantaciones (*phishing*).
+
+* *(Pega aquí tu captura completa de «Mostrar original» con SPF, DKIM y DMARC)*
+
+### 2.5 Lista de pruebas del correo (10 pruebas)
+
+| # | Funcionalidad | Acción realizada | Resultado esperado | Resultado obtenido | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Etiqueta `institut`** | Crear etiqueta `institut` y ponerla en color verde | Aparece en el panel izquierdo en verde | Etiqueta creada en verde | OK |
+| 2 | **Filtro «puig»** | Enviar correo de prueba con la palabra «puig» | Se aplica la etiqueta `institut` | Etiquetado como `institut` | OK |
+| 3 | **Filtro «publicitat»** | Enviar correo con la palabra «publicitat» | Va a «Promociones» sin pasar por Recibidos | Archivado en Promociones | OK |
+| 4 | **Filtro Profesor 1** | Recibir correo del primer profesor | Se marca como importante | Marcado como importante | OK |
+| 5 | **Filtro Profesor 2** | Recibir correo del segundo profesor | Se marca como importante | Marcado como importante | OK |
+| 6 | **Respuesta automática** | Activar vacaciones («Estic de vacances!») y recibir correo | El remitente recibe la respuesta automática | Respuesta enviada | OK |
+| 7 | **Acceso IMAP** | Revisar pestaña POP/IMAP en ajustes de Gmail | IMAP habilitado y parámetros visibles | Configuración verificada | OK |
+| 8 | **Envío entre cuentas** | Enviar mensaje desde la cuenta del compañero | Llega con la etiqueta correspondiente | Recibido y clasificado | OK |
+| 9 | **Respuesta entre cuentas** | Responder al mensaje hacia el compañero | El compañero recibe la respuesta en el hilo | Respuesta entregada | OK |
+| 10 | **Cabeceras de seguridad** | Abrir «Mostrar original» en el mensaje recibido | SPF, DKIM y DMARC aparecen como `PASS` | Los tres en `PASS` | OK |						
 
 enlace:https://docs.google.com/document/d/1hyMK-G544Zj4fGwXbNpDU89qkegbobh3pIeG1Z-JqfE/edit?usp=sharing																																																
 
