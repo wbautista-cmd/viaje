@@ -15,9 +15,9 @@
 **POP3** descarga los correos del servidor a un único dispositivo y, por defecto, los borra del servidor, por lo que no se sincronizan entre equipos. En cambio, **IMAP** mantiene los mensajes en el servidor y sincroniza en tiempo real todas las carpetas, estados (leído/no leído) y borrados en todos los dispositivos conectados.
 
 ### 1.3 – 1.5 Evidencias de etiquetas, filtros y respuesta automática
-* *(Pega aquí tu captura completa de la etiqueta verde `institut`)*
-* *(Pega aquí tu captura completa de los 5 filtros configurados)*
-* *(Pega aquí tu captura completa de la respuesta automática «Estic de vacances!»)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/802b613d-0d30-43f1-9053-12e249a26124" />
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/05252552-d8ab-4243-900f-86624dccf6b6" />
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/78d25c08-5416-4890-8e5c-a26e911b3c53" />
 
 enlace:https://docs.google.com/document/d/1uKX2hFnek6YjhXOW1ee1LXAAXvvHZbVWpr-IOq51O-s/edit?usp=sharing											
 
