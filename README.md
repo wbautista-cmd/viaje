@@ -11,6 +11,13 @@
 | **Google Drive** | Almacenamiento en la nube, sincronización de archivos y gestión de permisos de compartición. | Usuarios particulares, centros educativos y empresas que trabajan con archivos compartidos. |
 | **Google Tasks** | Gestión sencilla de listas de tareas pendientes con fechas límite integrada con Gmail y Calendar. | Personas que buscan organizar pendientes diarios o entregas sin complejidad. |
 
+### 1.2 Diferencia entre IMAP y POP3
+**POP3** descarga los correos del servidor a un único dispositivo y, por defecto, los borra del servidor, por lo que no se sincronizan entre equipos. En cambio, **IMAP** mantiene los mensajes en el servidor y sincroniza en tiempo real todas las carpetas, estados (leído/no leído) y borrados en todos los dispositivos conectados.
+
+### 1.3 – 1.5 Evidencias de etiquetas, filtros y respuesta automática
+* *(Pega aquí tu captura completa de la etiqueta verde `institut`)*
+* *(Pega aquí tu captura completa de los 5 filtros configurados)*
+* *(Pega aquí tu captura completa de la respuesta automática «Estic de vacances!»)*
 
 enlace:https://docs.google.com/document/d/1uKX2hFnek6YjhXOW1ee1LXAAXvvHZbVWpr-IOq51O-s/edit?usp=sharing											
 
