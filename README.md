@@ -40,7 +40,7 @@
 * **DKIM (DomainKeys Identified Mail):** Indica `PASS` y confirma mediante firma criptográfica que el mensaje no ha sido alterado durante el envío.
 * **DMARC:** El resultado de DMARC aparece NO, porque no existe una política DMARC publicada, Gmail marca esa comprobación como fallida, aunque los protocolos SPF y DKIM funcionan correctamente (PASS).
 
-* *(Pega aquí tu captura completa de «Mostrar original» con SPF, DKIM y DMARC)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/4fd1e53d-dd7c-48fc-ab5c-3bbff63c9801" />
 
 ### 2.5 Lista de pruebas del correo (10 pruebas)
 
