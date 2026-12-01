@@ -76,7 +76,7 @@ En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuest
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0c3940d0-5608-4bc8-8ee2-71f5c7cb1065" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f2a7521a-6bdc-4f42-bc2a-716e04481d1a" />*
-
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/91a109cd-f3c8-4119-9053-a04cfccd7b5a" />*
 
 
 COMPARTIENDO EL CALENDARIÓ
