@@ -70,19 +70,14 @@ En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuest
 
 ### 3.3 – 3.7 Evidencias de Maps, Sheets y Calendar																																					
 
-* *(Pega aquí tu captura completa de la ruta en Google Maps)*
-* *(Pega aquí tu captura completa del presupuesto en Sheets mostrando la fórmula `IF`)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/b72d8935-20ae-4091-9785-d4061354b6be" />*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/9ab617de-680b-437d-a656-8c6d410e1f2d" />
+<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/70380c23-271b-445b-a2f2-722d2130b913" />
+*
 * *(Pega aquí tu captura completa del calendario `CALENDARI_NOM_COGNOMS`)*
 * *(Pega aquí tu captura completa del evento con el invitado confirmado y el recordatorio)*
 * *(Pega aquí tu captura completa de Google Tasks con las 3 tareas y fechas límite)*
 
-
-Fase 3 -----Viaje-----
-
-<img width="554" height="554" alt="imatge" src="https://github.com/user-attachments/assets/7165c881-efc4-43f9-9a3a-75672b6373cd" />
-
-RUTA DEL VIAJE
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/b72d8935-20ae-4091-9785-d4061354b6be" />
 
 CREACION DEL PRESUPUESTO Y COMPARTICION CON EL PROFESOR
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/9ab617de-680b-437d-a656-8c6d410e1f2d" />
