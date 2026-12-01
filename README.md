@@ -68,7 +68,14 @@
 ### 3.2 Explicación de la función `IF` en el presupuesto
 En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuesto"; "Te has pasado")` (o `=IF(...)`). Evalúa si el gasto total (**1.435 €**) es menor o igual al límite de **1.500 €**: si se cumple devuelve *«Dentro del presupuesto»*, y si lo supera devuelve *«Te has pasado»*.
 
-### 3.3 – 3.7 Evidencias de Maps, Sheets y Calendar																																															
+### 3.3 – 3.7 Evidencias de Maps, Sheets y Calendar																																					
+
+* *(Pega aquí tu captura completa de la ruta en Google Maps)*
+* *(Pega aquí tu captura completa del presupuesto en Sheets mostrando la fórmula `IF`)*
+* *(Pega aquí tu captura completa del calendario `CALENDARI_NOM_COGNOMS`)*
+* *(Pega aquí tu captura completa del evento con el invitado confirmado y el recordatorio)*
+* *(Pega aquí tu captura completa de Google Tasks con las 3 tareas y fechas límite)*
+
 
 Fase 3 -----Viaje-----
 
