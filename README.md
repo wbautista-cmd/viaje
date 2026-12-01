@@ -73,14 +73,10 @@ En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuest
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/b72d8935-20ae-4091-9785-d4061354b6be" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/9ab617de-680b-437d-a656-8c6d410e1f2d" />
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/70380c23-271b-445b-a2f2-722d2130b913" />*
-* *(Pega aquí tu captura completa del calendario `CALENDARI_NOM_COGNOMS`)*
-* *(Pega aquí tu captura completa del evento con el invitado confirmado y el recordatorio)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0c3940d0-5608-4bc8-8ee2-71f5c7cb1065" />*
 * *(Pega aquí tu captura completa de Google Tasks con las 3 tareas y fechas límite)*
 
-
-CREACIÖN DEL CALENDARIÓ
-
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />
 
 CREACIÓN DE LOS EVENTOS DEL CALENDARIO
 
