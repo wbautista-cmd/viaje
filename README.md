@@ -75,16 +75,9 @@ En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuest
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/70380c23-271b-445b-a2f2-722d2130b913" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0c3940d0-5608-4bc8-8ee2-71f5c7cb1065" />*
-* *(Pega aquí tu captura completa de Google Tasks con las 3 tareas y fechas límite)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f2a7521a-6bdc-4f42-bc2a-716e04481d1a" />*
 
 
-CREACIÓN DE LOS EVENTOS DEL CALENDARIO
-
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/e3a1d7e9-f19d-458d-b411-64360191cbed" /> 
-
-CREACIÓN DE LOS RECORDATORIOS
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/ec65897e-232c-4ab2-9c95-0ef9e7d94301" />
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0c3940d0-5608-4bc8-8ee2-71f5c7cb1065" />
 
 COMPARTIENDO EL CALENDARIÓ
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 13-44-14" src="https://github.com/user-attachments/assets/bf29a93c-1f26-4e38-add4-19e8497186f1" />
