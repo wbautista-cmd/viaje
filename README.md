@@ -38,7 +38,7 @@
 ### 2.4 Análisis de cabeceras: SPF, DKIM y DMARC
 * **SPF (Sender Policy Framework):** Indica `PASS` y verifica que la IP del servidor remitente está autorizada por el dominio para enviar correos en su nombre.
 * **DKIM (DomainKeys Identified Mail):** Indica `PASS` y confirma mediante firma criptográfica que el mensaje no ha sido alterado durante el envío.
-* **DMARC:** El resultado de DMARC aparece NO, porque no existe una política DMARC publicada, Gmail marca esa comprobación como fallida, aunque los protocolos SPF y DKIM funcionan correctamente (PASS).
+* **DMARC:** El resultado de DMARC aparece FAIL, porque no existe una política DMARC publicada, Gmail marca esa comprobación como fallida, aunque los protocolos SPF y DKIM funcionan correctamente (PASS).
 
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/4fd1e53d-dd7c-48fc-ab5c-3bbff63c9801" />*
 
