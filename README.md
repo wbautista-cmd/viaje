@@ -57,7 +57,18 @@
 | 9 | **Respuesta entre cuentas** | Responder al mensaje hacia el compañero | El compañero recibe la respuesta en el hilo | Respuesta entregada | OK |
 | 10 | **Cabeceras de seguridad** | Abrir «Mostrar original» en el mensaje recibido | SPF, DKIM y DMARC aparecen como `PASS` | Los tres en `PASS` | OK |						
 
-enlace:https://docs.google.com/document/d/1hyMK-G544Zj4fGwXbNpDU89qkegbobh3pIeG1Z-JqfE/edit?usp=sharing																																																
+---
+
+## Fase 3: El viaje (Ruta, Presupuesto y Calendario)
+
+### 3.1 Enlaces del proyecto
+* **Ruta en Google Maps (7 días ida y vuelta):** [Pega aquí tu enlace de Google Maps]
+* **Hoja de cálculo del presupuesto (Google Sheets):** [Pega aquí tu enlace de Google Sheets]
+
+### 3.2 Explicación de la función `IF` en el presupuesto
+En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuesto"; "Te has pasado")` (o `=IF(...)`). Evalúa si el gasto total (**1.435 €**) es menor o igual al límite de **1.500 €**: si se cumple devuelve *«Dentro del presupuesto»*, y si lo supera devuelve *«Te has pasado»*.
+
+### 3.3 – 3.7 Evidencias de Maps, Sheets y Calendar																																															
 
 Fase 3 -----Viaje-----
 
