@@ -116,14 +116,3 @@ Al compartir con **«cualquier persona que tenga el enlace»**, cualquiera en In
 
 He elegido compartirlo con **personas concretas** (añadiendo los correos del profesorado con permiso de **Lector**), porque protege la privacidad del documento, evita accesos externos no deseados y permite que los docentes revisen el presupuesto sin riesgo de que nadie modifique las fórmulas.
 
-Fase 4 -----Permisos y pruebas----
-
-1.1 Hoja de calculo
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/7e129775-7b73-44c1-9035-5bda407efbb6" />
-
-
-1.2 Calendario
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cafa6512-020a-43ed-adf7-cce8e42802f6" />
-
-2 Verificacion en 2 pasos
-<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/98dad49e-0200-40e8-8a69-5b3e3eb55050" />
