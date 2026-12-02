@@ -87,10 +87,10 @@ COMPARTIENDO EL CALENDARIÓ
 ## Fase 4: Permisos, seguridad y pruebas
 
 ### 4.1 – 4.2 Verificación de permisos y seguridad (2FA)
-* *(Pega aquí tu captura completa de los permisos de la hoja de cálculo compartida con los profes)*
-* *(Pega aquí tu captura completa del calendario compartido visto desde la cuenta del compañero)*
-* *(Pega aquí tu captura completa de la verificación en dos pasos activa en tu cuenta)*
-
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/7e129775-7b73-44c1-9035-5bda407efbb6" />*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cafa6512-020a-43ed-adf7-cce8e42802f6" />*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/98dad49e-0200-40e8-8a69-5b3e3eb55050" />*
+  
 ### 4.3 Lista de pruebas del calendario, permisos y ruta (10 pruebas)
 
 | # | Elemento / Funcionalidad | Acción realizada | Resultado esperado | Resultado obtenido | Estado |
