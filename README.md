@@ -114,5 +114,5 @@ COMPARTIENDO EL CALENDARIÓ
 
 Al compartir con **«cualquier persona que tenga el enlace»**, cualquiera en Internet con la URL puede abrir el archivo sin iniciar sesión ni identificarse. En cambio, al compartir con **personas concretas**, solo pueden entrar las cuentas autorizadas tras iniciar sesión.
 
-He elegido compartirlo con **personas concretas** (añadiendo los correos del profesorado con permiso de **Lector**), porque protege la privacidad del documento, evita accesos externos no deseados y permite que los docentes revisen el presupuesto sin riesgo de que nadie modifique las fórmulas.
+He elegido compartirlo con **personas concretas** (añadiendo los correos del profesorado con permiso de **Lector**), porque protege la privacidad del documento,pero por si las dudas eligi que todos que tengan el enlace entren en modo lector.
 
