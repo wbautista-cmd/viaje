@@ -84,6 +84,37 @@ COMPARTIENDO EL CALENDARIÓ
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/c92e0a2e-2f78-4018-a249-f9b291e2b0a8" />
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/91a109cd-f3c8-4119-9053-a04cfccd7b5a" />
 
+## Fase 4: Permisos, seguridad y pruebas
+
+### 4.1 – 4.2 Verificación de permisos y seguridad (2FA)
+* *(Pega aquí tu captura completa de los permisos de la hoja de cálculo compartida con los profes)*
+* *(Pega aquí tu captura completa del calendario compartido visto desde la cuenta del compañero)*
+* *(Pega aquí tu captura completa de la verificación en dos pasos activa en tu cuenta)*
+
+### 4.3 Lista de pruebas del calendario, permisos y ruta (10 pruebas)
+
+| # | Elemento / Funcionalidad | Acción realizada | Resultado esperado | Resultado obtenido | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Creación de calendario** | Crear calendario `CALENDARI_NOM_COGNOMS` | Aparece en «Mis calendarios» | Visible en el panel izquierdo | OK |
+| 2 | **Eventos del viaje (7 días)** | Añadir un evento por cada día (14 al 20 dic) | Los 7 días muestran ciudad, ruta y descripción | Eventos creados y ordenados | OK |
+| 3 | **Evento repetido con final** | Crear «Revisar la maleta» diario hasta el 20/12 | Se repite cada día y acaba el 20/12 | Finaliza el 20/12 correctamente | OK |
+| 4 | **Invitado en evento** | Invitar al compañero al evento de salida (Día 1) | El compañero recibe la invitación | Invitación enviada | OK |
+| 5 | **Respuesta del invitado** | El compañero acepta la invitación | Aparece confirmado como «Sí» en mi evento | Confirmación visible | OK |
+| 6 | **Recordatorio previo** | Configurar notificación de 1 día antes en el Día 1 | Programa el aviso para el 13/12 | Notificación guardada | OK |
+| 7 | **Lista de tareas (Tasks)** | Crear 3 tareas con fecha límite | Aparecen en Google Tasks con su fecha | Las 3 tareas visibles | OK |
+| 8 | **Permisos del calendario** | Compartir con el compañero («Ver todos los detalles») | Ve detalles pero no puede editar ni borrar | Comprobado desde su cuenta | OK |
+| 9 | **Permisos hoja de cálculo** | Compartir Sheets con el profesorado como «Lector» | Solo los profesores tienen acceso de lectura | Verificado en «Compartir» | OK |
+| 10 | **Ruta en Google Maps** | Abrir el enlace guardado de la ruta completa | Carga las paradas en orden, ida y vuelta | Carga sin errores | OK |
+
+---
+
+## Pregunta final de reflexión
+
+**¿Qué diferencia hay entre compartir la hoja de cálculo con «cualquier persona que tenga el enlace» y con personas concretas, y cuál has elegido y por qué?**
+
+Al compartir con **«cualquier persona que tenga el enlace»**, cualquiera en Internet con la URL puede abrir el archivo sin iniciar sesión ni identificarse. En cambio, al compartir con **personas concretas**, solo pueden entrar las cuentas autorizadas tras iniciar sesión.
+
+He elegido compartirlo con **personas concretas** (añadiendo los correos del profesorado con permiso de **Lector**), porque protege la privacidad del documento, evita accesos externos no deseados y permite que los docentes revisen el presupuesto sin riesgo de que nadie modifique las fórmulas.
 
 Fase 4 -----Permisos y pruebas----
 
