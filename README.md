@@ -30,7 +30,7 @@
 | **Correo entrante (IMAP)** | `imap.gmail.com` | `993` | SSL/TLS | Sí (Usuario y contraseña / OAuth2) |
 | **Correo saliente (SMTP)** | `smtp.gmail.com` | `465` / `587` | SSL/TLS o STARTTLS | Sí (Usuario y contraseña / OAuth2) |
 
-* *(Pega aquí tu captura completa de la configuración IMAP en Gmail)*
+* *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/416f8963-5726-4f76-9519-29bebf2b57ce" />*
 
 ### 2.2 – 2.3 Prueba entre dos cuentas
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/45153f40-c29c-44a0-9dbb-502b781ad395" />*
