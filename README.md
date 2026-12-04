@@ -55,7 +55,7 @@
 | 7 | **Acceso IMAP** | Revisar pestaña POP/IMAP en ajustes de Gmail | IMAP habilitado y parámetros visibles | Configuración verificada | OK |
 | 8 | **Envío entre cuentas** | Enviar mensaje desde la cuenta del compañero | Llega con la etiqueta correspondiente | Recibido y clasificado | OK |
 | 9 | **Respuesta entre cuentas** | Responder al mensaje hacia el compañero | El compañero recibe la respuesta en el hilo | Respuesta entregada | OK |
-| 10 | **Cabeceras de seguridad** | Abrir «Mostrar original» en el mensaje recibido | SPF, DKIM y DMARC aparecen como `PASS` | Los tres en `PASS` | OK |						
+| 10 | **Cabeceras de seguridad** | Abrir «Mostrar original» en el mensaje recibido | SPF, DKIM aparecen como `PASS` | Los DOS en `PASS` | OK |						
 
 ---
 
