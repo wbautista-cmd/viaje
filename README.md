@@ -71,6 +71,7 @@ En la hoja de cálculo se usa la fórmula `=SI(E16<=1500; "Dentro del presupuest
 ### 3.3 – 3.7 Evidencias de Maps, Sheets y Calendar																																					
 
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/b72d8935-20ae-4091-9785-d4061354b6be" />*
+enlace:https://docs.google.com/spreadsheets/d/1Fzto9IVPlDOmg9gL5M7OUIu6DkOALwvgjIrWbAfOmdQ/edit?usp=sharing
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/9ab617de-680b-437d-a656-8c6d410e1f2d" />
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/70380c23-271b-445b-a2f2-722d2130b913" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />*
