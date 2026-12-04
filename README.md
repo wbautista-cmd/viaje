@@ -75,6 +75,7 @@ enlace:https://maps.app.goo.gl/rAmuFKRch8c56XbH8
 enlace:https://docs.google.com/spreadsheets/d/1Fzto9IVPlDOmg9gL5M7OUIu6DkOALwvgjIrWbAfOmdQ/edit?usp=sharing
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/9ab617de-680b-437d-a656-8c6d410e1f2d" />
 <img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/70380c23-271b-445b-a2f2-722d2130b913" />*
+enlace:https://calendar.google.com/calendar/u/0?cid=Y19hODdiZDk0NjU4MjE0MmU2M2EzYjYyZWY5Nzg0NDRmZGU4OWEwNTA5NmZhY2E3MjAxMWQwZDM4ZGQ3YmVhMjAwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/cd8fc115-eea0-40d2-9e1e-4b8c029be80e" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/0c3940d0-5608-4bc8-8ee2-71f5c7cb1065" />*
 * *<img width="1920" height="1080" alt="imatge" src="https://github.com/user-attachments/assets/f2a7521a-6bdc-4f42-bc2a-716e04481d1a" />*
